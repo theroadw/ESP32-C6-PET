@@ -33,3 +33,5 @@
 | 5+ Taps | Angry expression |
 | Long Press | Blush |
 | Swipe Left/Right | Display Clock |
+
+[![ESP32-C6-PET](Eyes.jpg)](Eyes.jpg)
